@@ -14,6 +14,7 @@ This page documents our initial journey with [keripy](https://github.com/WebOfTr
 brew install libsodium
 sudo ln -s /opt/homebrew/Cellar/libsodium/1.0.18_1/lib/libsodium.dylib /usr/local/lib/libsodium.dylib
 ```
+* install jq Json processor to prettify outputs (Mac: `brew install jq`)
 
 ## Agent + Witness
 
