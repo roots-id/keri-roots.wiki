@@ -16,6 +16,18 @@ sudo ln -s /opt/homebrew/Cellar/libsodium/1.0.18_1/lib/libsodium.dylib /usr/loca
 ```
 * install jq Json processor to prettify outputs (Mac: `brew install jq`)
 
-## Agent + Witness
 
+## Concepts and things we've learned
+* witnesses and watchers can witness/watch several agents.
+* gossip (based un UDP) between witnesses is not implemented yet in keripy. Controllers are responsible for propagating their key events to all their witnesses and then pass out all receipts from each witness to the other witnesses.
+* the controller is also responsible for introducing witnesses to each other when a controller uses them together.
+* Both agents and witnesses expose a CESR TCP port to stream KERI events (**TODO need to check if it's used by keripy agents**)
+* Witness expose a CESR HTTP for CESR streaming over HTTP. (**TODO need to check if that's the one used by karipy agents**)
+* Agents expose an HTTP OpenAPI for controllers (`http://localhost:{port}/swaggerui/index.html`)
+* Witness in keripy are promiscuous, meaning that they will respond with signed receipts as long as they are defined in KEL.
+* Agents expose Server Send Events interface. Currently it only notifies that a new message arrive at the mailbox. Controller are responsible to retrieve them and mark as read or deleted. 
+* Witnesses expose a blind OOBI at path `/oobi`
+
+## First step: Agent + Witness
+The goal in this step is to reply a single agent with a single controller and verify that Key events are forwarded to the witness and signed receipts are received back. 
 
