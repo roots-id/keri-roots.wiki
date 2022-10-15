@@ -15,6 +15,7 @@ brew install libsodium
 sudo ln -s /opt/homebrew/Cellar/libsodium/1.0.18_1/lib/libsodium.dylib /usr/local/lib/libsodium.dylib
 ```
 * install jq Json processor to prettify outputs (Mac: `brew install jq`)
+* in my Mac dbs and keystrores are saved in `~/.keri`. To repeat tests it's useful to delete it periodically `rm -r ~/.keri` 
 
 
 ## Concepts and things we've learned
@@ -32,5 +33,10 @@ sudo ln -s /opt/homebrew/Cellar/libsodium/1.0.18_1/lib/libsodium.dylib /usr/loca
 The goal in this step is to reply a single agent with a single controller and verify that Key events are forwarded to the witness and signed receipts are received back. The following diagram shows the architecture:
 
 <img width="925" alt="Captura de Pantalla 2022-10-13 a la(s) 10 11 39 a m" src="https://user-images.githubusercontent.com/2913773/195605961-eea31645-a6c4-4330-ae6e-b5029b07cfc7.png">
+
+* Configure and start the witness
+
+
+* Configure and start the agent
 
 
