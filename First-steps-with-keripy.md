@@ -32,7 +32,7 @@ sudo ln -s /opt/homebrew/Cellar/libsodium/1.0.18_1/lib/libsodium.dylib /usr/loca
 ## First step: Agent + Witness
 The goal in this step is to reply a single agent with a single controller and verify that Key events are forwarded to the witness and signed receipts are received back. The following diagram shows the architecture:
 
-<img width="925" alt="Captura de Pantalla 2022-10-13 a la(s) 10 11 39 a m" src="https://user-images.githubusercontent.com/2913773/195605961-eea31645-a6c4-4330-ae6e-b5029b07cfc7.png">
+<img width="740" alt="Captura de Pantalla 2022-10-17 a la(s) 10 35 57 a m" src="https://user-images.githubusercontent.com/2913773/196191216-62aba9c2-aac8-4e97-b5e1-5ac3d97809ef.png">
 
 * Configure and start the witness
 
