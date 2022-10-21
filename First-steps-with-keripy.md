@@ -40,7 +40,7 @@ We can use the following `kli` command to launch three witnesses:
 ```
 kli witness demo
 ```
-We will use the first one with alias `wan`:
+We will use the first one with alias `wan` that exposes http port `5642`:
 ```
 Witness wan : BBilc4-L3tFUnfM_wJr4S4OJanAv_VmF_dJNN6vkf2Ha
 ```
