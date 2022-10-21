@@ -36,6 +36,7 @@ The goal in this step is to reply a single agent with a single controller and ve
 <img width="740" alt="Captura de Pantalla 2022-10-17 a la(s) 10 35 57 a m" src="https://user-images.githubusercontent.com/2913773/196191216-62aba9c2-aac8-4e97-b5e1-5ac3d97809ef.png">
 
 * Configure and start the witness
+
 We can use the following `kli` command to launch three witnesses:
 ```
 kli witness demo
@@ -46,6 +47,7 @@ Witness wan : BBilc4-L3tFUnfM_wJr4S4OJanAv_VmF_dJNN6vkf2Ha
 ```
 
 * Configure and start the agent
+
 Create a configuration file `conf.json` with `iurl` from witness:
 ```
 {
