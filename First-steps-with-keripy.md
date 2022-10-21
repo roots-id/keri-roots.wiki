@@ -57,7 +57,7 @@ Create a configuration file `conf.json` with `iurl` from witness:
 ```
 * Start the agent
 ```
-kli agent start --insecure --tcp 5971 --admin-http-port 5972 --config-file /Users/rodo/Code/LosDemas/keripy/scripts/keri/cf/demo-witness-oobis.json 
+kli agent start --insecure --tcp 5971 --admin-http-port 5972 --config-file conf.json 
 ```
 Note that port 5972 is for HTTP Admin Open API. Open API can be also accessed by a Swagger UI at http://localhost:5972/swaggerui/index.html
 
