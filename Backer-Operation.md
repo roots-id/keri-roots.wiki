@@ -1,4 +1,4 @@
-<img width="943" alt="Captura de Pantalla 2022-10-20 a la(s) 8 20 39 p m" src="https://user-images.githubusercontent.com/2913773/197077137-9048fe40-42ce-4a69-b3e4-dc604bb7e547.png">
+<img width="937" alt="Captura de Pantalla 2022-10-20 a la(s) 9 58 32 p m" src="https://user-images.githubusercontent.com/2913773/197086947-6e20ef9c-481f-472d-8fd9-db2d0a403425.png">
 
 ## Backer
 * The Agent has identifier `A`
