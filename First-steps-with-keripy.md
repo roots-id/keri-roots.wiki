@@ -69,7 +69,7 @@ curl -s "http://localhost:5972/codes" -H "accept: */*" -H "Content-Type: applica
 }
 ```
 
-* Create database and keystone
+* Create database and keystore
 ```
 curl -s -X POST "http://localhost:5972/boot" -H "accept: */*" -H "Content-Type: application/json" -d "{\"name\":\"rootsagent\",\"passcode\":\"6jiSnnltcxQbxqiaQuLor\"}" | jq
 {
@@ -135,7 +135,7 @@ curl -s -X GET "http://localhost:5972/ids" -H "accept: */*" |jq
   }
 ]
 ```
-* Get the KEL
+* Get the KEL where you can see the state and the inception event. Also note witness signature (why no receipts??)
 ```
 curl -s "http://localhost:5972/keystate/EDRc4HIqxKvCeafMxSMJM2tuQfkERkgtzUAAVLdk-bhj" -H "accept: */*" |jq
 {
@@ -229,7 +229,7 @@ curl -s -X PUT "http://localhost:5972/ids/Rooth/ixn" -H "accept: */*" -H "Conten
   ]
 }
 ```
-* Get the KEL
+* Get the KEL where you can see the state and and two events
 ```
 {
   "pre": "EDRc4HIqxKvCeafMxSMJM2tuQfkERkgtzUAAVLdk-bhj",
