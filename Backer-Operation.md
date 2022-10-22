@@ -3,7 +3,7 @@
 ## Backer
 * The Agent has identifier `A`
 * The Backer has a Non Transferable identifier `B`
-* The Backer has a Cardano Address `addrB` that must be dedicated for identifier `A`
+* The Backer has a Cardano Address `addrB` that must be dedicated for identifier `A` (can I use same CESR AID to derive Cardano addr?)
 * The Backer is designated by identifier `A` at inception event
 * The designation includes a reference to `addrB` in inception event
 * The Agent can rotate backers when needed
