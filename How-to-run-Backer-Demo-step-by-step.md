@@ -307,5 +307,5 @@ SeqNo: 4 - Fees: 0.202197 ADA
 ```
 Note the following:
 - since the metadata published into Cardano blockchain can not have fields with more that 64 characters, we had to convert some string to an array of shorter strings
-- we display the Fees that each transaction costs, that ara around 0.20 ADA ~ less that 10 cents of US dollar at current market price 
+- Transaction fees that are around 0.20 ADA ~ less that 10 cents of US dollar at current market price 
 
