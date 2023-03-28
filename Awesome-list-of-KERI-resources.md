@@ -1,0 +1,1 @@
+* [KERI Tutorial Series – KLI: Sign and Verify with Heartnet](https://kentbull.com/2023/01/27/keri-tutorial-series-kli-sign-and-verify-with-heartnet/) from Kent Bull
